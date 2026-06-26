@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jawad | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section class="hero">
+    <div class="hero-wave"></div>
+    <div class="container">
+      <img src="https://avatars.githubusercontent.com/u/241048403?v=4" alt="Jawad" class="avatar" />
+      <h1>Jawad</h1>
+      <p class="tagline">Full-Stack Developer | FYP - Grab & Go</p>
+      <div class="typing-line">🚀 MERN Stack Developer · 🏪 Building Grab & Go · 📊 Data Science Enthusiast</div>
+      <div class="hero-links">
+        <a href="https://github.com/jawad13fw" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="container">
+      <h2>👨‍💻 About Me</h2>
+      <div class="code-block">
+        <pre><span class="kw">const</span> <span class="var">jawad</span> = {<br>  role         : <span class="str">"Full-Stack Developer"</span>,<br>  passion      : [<span class="str">"Building scalable web apps"</span>, <span class="str">"Data Science"</span>, <span class="str">"Problem Solving"</span>],<br>  currentFocus : <span class="str">"Final Year Project — Grab & Go 🛵"</span>,<br>  building     : [<span class="str">"Web Apps"</span>, <span class="str">"Delivery Marketplace"</span>, <span class="str">"NLP Models"</span>],<br>  funFact      : <span class="str">"Turning ideas into production-ready code 🚀"</span><br>};</pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills">
+    <div class="container">
+      <h2>🚀 Tech Stack</h2>
+
+      <h3 class="skill-cat">🌐 Frontend</h3>
+      <div class="skills-list">
+        <span class="skill-badge react">React</span>
+        <span class="skill-badge js">JavaScript</span>
+        <span class="skill-badge html">HTML5</span>
+        <span class="skill-badge css">CSS3</span>
+        <span class="skill-badge tailwind">Tailwind CSS</span>
+        <span class="skill-badge fm">Framer Motion</span>
+      </div>
+
+      <h3 class="skill-cat">🛠️ Backend</h3>
+      <div class="skills-list">
+        <span class="skill-badge node">Node.js</span>
+        <span class="skill-badge express">Express.js</span>
+        <span class="skill-badge socket">Socket.io</span>
+        <span class="skill-badge jwt">JWT</span>
+      </div>
+
+      <h3 class="skill-cat">🗄️ Database & Tools</h3>
+      <div class="skills-list">
+        <span class="skill-badge mongo">MongoDB</span>
+        <span class="skill-badge mg">Mongoose</span>
+        <span class="skill-badge git">Git</span>
+        <span class="skill-badge stripe">Stripe</span>
+      </div>
+
+      <h3 class="skill-cat">🤖 AI / ML</h3>
+      <div class="skills-list">
+        <span class="skill-badge python">Python</span>
+        <span class="skill-badge sklearn">scikit-learn</span>
+        <span class="skill-badge pandas">Pandas</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects">
+    <div class="container">
+      <h2>🌟 Featured Projects</h2>
+
+      <table class="projects-table">
+        <tr>
+          <td class="project-cell">
+            <h3>🛵 Grab & Go (FYP)</h3>
+            <p><i>Full-featured multi-vendor delivery marketplace.</i></p>
+            <ul>
+              <li>Multi-vendor system with role-based dashboards</li>
+              <li>Real-time order tracking via Socket.io & Stripe payments</li>
+              <li>Google Gemini AI integration</li>
+              <li>Delivery request system with rider assignment</li>
+            </ul>
+            <p class="stack-label"><b>Stack:</b> React 19, Node.js, Express 5, MongoDB, Socket.io, Stripe</p>
+            <a href="https://github.com/jawad13fw/grab-and-go" class="btn">Repository</a>
+          </td>
+          <td class="project-cell">
+            <h3>🧠 Sentiment Analysis</h3>
+            <p><i>NLP classifier for restaurant review sentiment.</i></p>
+            <ul>
+              <li>NLTK preprocessing pipelines (stemming, stopwords)</li>
+              <li>Logistic Regression (77.5%), Random Forest (74%), Naive Bayes</li>
+              <li>CountVectorizer with 1500 most frequent words</li>
+              <li>Model persistence via joblib</li>
+            </ul>
+            <p class="stack-label"><b>Stack:</b> Python, Scikit-Learn, Pandas, NLTK, Jupyter</p>
+            <a href="https://github.com/jawad13fw/Sentiment-Analysis" class="btn">Repository</a>
+          </td>
+        </tr>
+        <tr>
+          <td class="project-cell">
+            <h3>🍽️ Restaurant Management System</h3>
+            <p><i>Clean MVC backend for restaurant operations.</i></p>
+            <ul>
+              <li>JWT authentication with role-based access</li>
+              <li>Full CRUD for Users, Menu, Tables, Reservations, Inventory, Orders</li>
+              <li>Mongoose relational refs for data integrity</li>
+            </ul>
+            <p class="stack-label"><b>Stack:</b> Node.js, Express, MongoDB, Mongoose, JWT</p>
+            <a href="https://github.com/jawad13fw/RestorentManagementSystem" class="btn">Repository</a>
+          </td>
+          <td class="project-cell">
+            <h3>🎟️ Event Registration System</h3>
+            <p><i>Secure event booking with JWT authentication.</i></p>
+            <ul>
+              <li>JWT-based authentication with route protection</li>
+              <li>MongoDB schema for Users & Events with refs</li>
+              <li>Full CRUD + React frontend</li>
+            </ul>
+            <p class="stack-label"><b>Stack:</b> React, Express, MongoDB, Node.js, JWT</p>
+            <a href="https://github.com/jawad13fw/Event-Registration-System" class="btn">Repository</a>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="container">
+      <h2>📊 GitHub Stats</h2>
+      <div class="stats-grid">
+        <img src="https://github-readme-stats.vercel.app/api?username=jawad13fw&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jawad13fw&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />
+        <img src="https://streak-stats.demolab.com?user=jawad13fw&theme=tokyonight&hide_border=true" alt="Streak" />
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Jawad &mdash; "Code is like humor. When you have to explain it, it's bad." &mdash; Cory House</p>
+    </div>
+  </footer>
+
+</body>
+</html>
